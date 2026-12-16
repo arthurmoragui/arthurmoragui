@@ -7,11 +7,12 @@ requirements, data models and working prototypes. I work closely with developers
 and QA in small squads, and I like taking an idea from the first conversation
 with the user to something they can actually test.
 
-### Featured project
+### Featured projects
 
 | Project | What it shows |
 |---|---|
 | [**Cash Flow Dashboard**](https://github.com/arthurmoragui/cashflow-dashboard-powerbi) | Power BI dashboard for payables, receivables and balances: process mapping, user stories, star schema, forecast vs realized |
+| [**Commodity Prices in Power BI**](https://github.com/arthurmoragui/commodity-prices-powerbi) | Automated current-price column from free official data: requirements, process redesign, Power Query and DAX |
 
 ### Toolbox
 
