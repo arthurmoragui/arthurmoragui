@@ -17,7 +17,7 @@ with the user to something they can actually test.
 ### Toolbox
 
 `User stories & acceptance criteria` · `Process mapping (AS-IS / TO-BE)` · `Data modeling` · `SQL` ·
-`Power BI (DAX, Power Query)` · `ERP: Microsoft Dynamics 365 (purchasing, sales, inventory, finance)`
+`Power BI (DAX, Power Query)` · `ERP (including Microsoft Dynamics 365 Business Central)` · `Jira` · `Confluence`
 
 ### Languages
 
