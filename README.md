@@ -1,12 +1,29 @@
-- 👋 Hi, I’m @arthurmoragui
-- 👀 I’m interested in Keep developing my skills
-- 🌱 I’m currently learning Python, and practicing SQL
-- 💞️ I’m looking to collaborate on databases 
-- 📫 How to reach me [...](https://www.linkedin.com/in/arthurmoragui/)
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I love beach tennis, cook and pretend to play ukulele.
+## Hi, I'm Arthur Moreira Aguiar 👋
 
-<!---
-arthurmoragui/arthurmoragui is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Business Analyst | ERP · Finance · Business Intelligence · Agribusiness**
+
+Over 6 years turning business problems in finance, operations and ERP into clear
+requirements, data models and working prototypes. I work closely with developers
+and QA in small squads, and I like taking an idea from the first conversation
+with the user to something they can actually test.
+
+### Featured project
+
+| Project | What it shows |
+|---|---|
+| [**Cash Flow Dashboard**](https://github.com/arthurmoragui/cashflow-dashboard-powerbi) | Power BI dashboard for payables, receivables and balances: process mapping, user stories, star schema, forecast vs realized |
+
+### Toolbox
+
+`User stories & acceptance criteria` · `Process mapping (AS-IS / TO-BE)` · `Data modeling` · `SQL` · `Python` ·
+`Power BI (DAX, Power Query)` · `ERP: Microsoft Dynamics 365 (purchasing, sales, inventory, finance)`
+
+### Languages
+
+Portuguese (native) · English (proficient) · Spanish (basic)
+
+---
+
+*These repositories show the construction logic only. No company data or values are published.*
+
+📫 [LinkedIn](https://www.linkedin.com/in/arthurmoragui/)
