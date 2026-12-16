@@ -1,30 +1,22 @@
-## Hi, I'm Arthur Moreira Aguiar 👋
+## Hi, I'm Arthur Moreira Aguiar
 
-**Business Analyst | ERP · Finance · Business Intelligence · Agribusiness**
+Business Analyst working with ERP, finance and business intelligence, mostly in agribusiness.
 
-Over 6 years turning business problems in finance, operations and ERP into clear
-requirements, data models and working prototypes. I work closely with developers
-and QA in small squads, and I like taking an idea from the first conversation
-with the user to something they can actually test.
+I've spent the last 6+ years between the business side and IT: figuring out what finance and operations actually need, turning that into requirements and data models, and working with developers and QA in small squads until it's something people can use.
 
-### Featured projects
+### Projects
 
-| Project | What it shows |
-|---|---|
-| [**Cash Flow Dashboard**](https://github.com/arthurmoragui/cashflow-dashboard-powerbi) | Power BI dashboard for payables, receivables and balances: process mapping, user stories, star schema, forecast vs realized |
-| [**Commodity Prices in Power BI**](https://github.com/arthurmoragui/commodity-prices-powerbi) | Automated current-price column from free official data: requirements, process redesign, Power Query and DAX |
+- [Cash Flow Dashboard](https://github.com/arthurmoragui/cashflow-dashboard-powerbi): payables, receivables and bank balances in one Power BI dashboard, checked against the ERP. Process mapping, user stories, data model and DAX.
+- [Commodity Prices in Power BI](https://github.com/arthurmoragui/commodity-prices-powerbi): an automatic current-price column built on free official data. Requirements, process redesign, Power Query and DAX.
 
-### Toolbox
+Both repos show how the work was done. They don't contain any company data.
 
-`User stories & acceptance criteria` · `Process mapping (AS-IS / TO-BE)` · `Data modeling` · `SQL` ·
-`Power BI (DAX, Power Query)` · `ERP (including Microsoft Dynamics 365 Business Central)` · `Jira` · `Confluence`
+### Tools and skills
+
+User stories and acceptance criteria · Process mapping (AS-IS / TO-BE) · Data modeling · SQL · Power BI (DAX, Power Query) · ERP (including Microsoft Dynamics 365 Business Central) · Jira · Confluence
 
 ### Languages
 
 Portuguese (native) · English (proficient) · Spanish (basic)
 
----
-
-*These repositories show the construction logic only. No company data or values are published.*
-
-📫 [LinkedIn](https://www.linkedin.com/in/arthurmoragui/)
+[LinkedIn](https://www.linkedin.com/in/arthurmoragui/)
